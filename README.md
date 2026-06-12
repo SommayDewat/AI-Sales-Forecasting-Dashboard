@@ -175,28 +175,44 @@ The system forecasts future sales using historical sales patterns and machine le
 
 ## Project Structure
 
+```text
 AI-Sales-Forecasting-Dashboard
 
 ├── app.py
-├── requirements.txt
 ├── README.md
+├── requirements.txt
+├── .gitignore
+
 ├── data
 │   └── SampleSuperstore.csv
+
+├── images
+│   └── banner.png
+
 ├── models
 │   └── sales_forecast_model.pkl
-├── screenshots
-│   └── actual_vs_predicted.png
-├── reports
+
 ├── notebooks
+│   └── sales_analysis.ipynb
+
+├── reports
+│   └── executive_report.csv
+
+├── screenshots
+│   ├── dashboard_home.png
+│   ├── sales_analytics.png
+│   ├── forecasting_page.png
+│   ├── recommendations_page.png
+│   └── actual_vs_predicted.png
+
 └── src
     ├── data_cleaning.py
     ├── eda.py
     ├── train_model.py
     ├── model_comparison.py
     ├── model_evaluation.py
-    ├── business_insights.py
-    ├── recommendation_engine.py
-
+    └── recommendation_engine.py
+```
 ---
 
 ## Future Enhancements
