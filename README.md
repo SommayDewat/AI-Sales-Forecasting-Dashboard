@@ -7,6 +7,10 @@ The AI-Powered Sales Forecasting & Business Intelligence Platform is an end-to-e
 
 The platform combines data analytics, machine learning, forecasting, and business intelligence into a single interactive dashboard to support data-driven decision-making.
 
+## 🚀 Live Demo
+
+https://sales-intelligence-platform.streamlit.app/
+
 ---
 
 ## Problem Statement
